@@ -9,7 +9,6 @@ ACT / CompACT（ACT に力・トルクの入力を足したもの）で模倣学
 もとは ROS1（catkin）でした。移植の記録は `ROS2_MIGRATION_LOG.md` にあります。
 
 主な利用先は [quantumbeam/onolab_ros2](https://github.com/quantumbeam/onolab_ros2) の FR3（ペストル + Leptrino 構成）です。
-onolab_ros2 は `ros2_ws/src/third_party.repos` でこのリポジトリを SHA 固定して `vcs import` で取得します。
 使い方・注意点の詳しい説明は、onolab_ros2 の `ros2_ws/src/onolab_robot_bringup/README.md`
 「Touch（ハプティクスデバイス）でのFR3遠隔操作と模倣学習（`gello_ros`）」の節にあります。
 
